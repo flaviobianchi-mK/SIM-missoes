@@ -4,13 +4,15 @@
  * Tipografia e radius: SIM-primitivos | Espaçamento e layout: Apple
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;500;600;700&family=Comfortaa:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&family=Comfortaa:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,500&display=swap');
 
 :root {
 
   /* ── FONTES — SIM-primitivos ───────────────── */
   --font-display: 'Lexend Deca', sans-serif;
   --font-body: 'Comfortaa', sans-serif;
+  --font-accent: 'Playfair Display', Georgia, serif;
+  /* serifa itálica — só para palavras de destaque dentro de títulos */
 
   /* ── ESCALA TIPOGRÁFICA — rem ──────────────── */
   --text-display: 3.8125rem;
@@ -39,6 +41,7 @@
   /* 13px  Overline       */
 
   /* ── PESOS ─────────────────────────────────── */
+  --font-light: 300;
   --font-regular: 400;
   --font-medium: 500;
   --font-semibold: 600;
@@ -84,10 +87,23 @@
   --color-accent-secondary: #132238;
   /* azul marinho — cor secundária SIM */
   --color-accent-light: rgba(255, 149, 0, 0.14);
+  --color-accent-highlight: rgba(255, 149, 0, 0.32);
+  /* marca-texto atrás de palavras em destaque */
+  --color-accent-soft: #FFE7C2;
+  /* creme de laranja — cards claros */
+  --color-text-on-accent: #132238;
+  /* texto sobre o laranja (contraste 7:1) */
+  --color-text-light-muted: rgba(245, 245, 247, 0.62);
+  --color-text-light-faint: rgba(245, 245, 247, 0.28);
+  --color-text-dark-muted: rgba(19, 34, 56, 0.62);
+  --color-glass: rgba(255, 255, 255, 0.24);
+  --color-glass-border: rgba(255, 255, 255, 0.35);
+  --color-track: rgba(19, 34, 56, 0.12);
 
   /* Bordas e overlay */
   --color-border-light: rgba(0, 0, 0, 0.08);
   --color-border-dark: rgba(255, 255, 255, 0.12);
+  --color-whatsapp:         #25D366;
   --color-overlay: rgba(0, 0, 0, 0.60);
   --color-overlay-hero: rgba(0, 0, 0, 0.50);
 
@@ -103,7 +119,7 @@
 
   --section-padding-v: 100px;
   --section-padding-v-mobile: 60px;
-  --max-content-width: 60vw;
+  --max-content-width: 980px;
   --max-content-width-wide: 1200px;
 
   /* ── BORDER RADIUS — SIM-primitivos ────────── */
@@ -122,9 +138,20 @@
   /* ── SOMBRAS — Apple ───────────────────────── */
   --shadow-card: 0 2px 24px rgba(0, 0, 0, 0.12);
   --shadow-popover: 0 4px 48px rgba(0, 0, 0, 0.18);
+  --shadow-offset: 0 4px 0 0 var(--color-bg-primary);
+  /* sombra sólida deslocada dos CTAs */
+  --shadow-offset-light: 0 4px 0 0 var(--color-accent);
+
+  /* ── MOVIMENTO ─────────────────────────────── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.2, 0.64, 1);
+  --dur-fast: 0.2s;
+  --dur-base: 0.45s;
+  --dur-reveal: 0.9s;
 
   /* ── NAVEGAÇÃO — Apple ─────────────────────── */
   --nav-height-global: 52px;
+  --nav-width-scrolled: 920px;
   --nav-bg-dark: rgba(10, 10, 10, 0.85);
   --nav-bg-light: rgba(255, 255, 255, 0.85);
   --nav-blur: saturate(180%) blur(20px);

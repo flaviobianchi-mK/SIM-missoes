@@ -3,495 +3,208 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Apoie a missão de Neno e Liz Bianchi em Beja, Portugal. Revitalização de igrejas, evangelismo universitário e apoio a imigrantes no sul de Portugal.">
-  <title>Simplesmente Missões em Beja, Portugal</title>
+  <meta name="description" content="Apoie a missão de Neno e Liz Bianchi em Beja, Portugal. Revitalização e plantação de igrejas, evangelismo universitário e apoio a imigrantes no sul de Portugal.">
+  <title>Simplesmente Missões · Beja, Portugal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://i.ytimg.com">
 
   <!-- Design System -->
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/responsive.css">
 
-  <!-- Favicon placeholder -->
-  <link rel="icon" type="image/png" href="img/logo-sm.png">
+  <link rel="icon" type="image/png" href="img/marca/Frame 1-4.png">
 </head>
 <body>
 
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
   <!-- ════════════════════════════════════════
-       NAV GLOBAL — sticky blur
+       NAV — barra flutuante que encolhe ao rolar
   ════════════════════════════════════════ -->
-  <header>
-    <nav class="global-nav" role="navigation" aria-label="Navegação principal">
-      <div class="global-nav__inner">
+  <header class="site-nav" id="site-nav">
+    <nav class="site-nav__bar" aria-label="Navegação principal">
 
-        <!-- Logo — versão branca para fundo escuro -->
-        <a class="global-nav__logo" href="#inicio" aria-label="Simplesmente Missões início">
-          <img src="img/marca/Frame 1-1.png" alt="Logo Simplesmente Missões">
+      <a class="site-nav__logo" href="#inicio" aria-label="Simplesmente Missões, voltar ao início">
+        <img class="site-nav__logo-img site-nav__logo-img--light" src="img/marca/Frame 1-1.png" alt="" width="500" height="160">
+        <img class="site-nav__logo-img site-nav__logo-img--dark" src="img/marca/Frame 1.png" alt="" width="500" height="160">
+      </a>
+
+      <ul class="site-nav__links" role="list">
+        <li><a href="#por-que-beja">Por que Beja</a></li>
+        <li><a href="#quem-somos">Neno e Liz</a></li>
+        <li><a href="#missao">Nossa Missão</a></li>
+        <li><a href="#parceiros">Parceiros</a></li>
+      </ul>
+
+      <div class="site-nav__actions">
+        <a class="site-nav__social" href="https://www.instagram.com/simplesmentemissoes/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-
-        <!-- Links desktop -->
-        <ul class="global-nav__links" role="list">
-          <li><a href="#missao">Nossa Missão</a></li>
-          <li><a href="#por-que-beja">Por que Beja</a></li>
-          <li><a href="#neno-liz">Neno e Liz</a></li>
-          <li><a href="#parceiros">Parceiros</a></li>
-        </ul>
-
-        <!-- Grupo direito: redes sociais + separador + CTA -->
-        <div class="global-nav__actions">
-          <div class="global-nav__social">
-            <a href="https://www.instagram.com/simplesmentemissoes/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <a href="https://www.youtube.com/@simplesmentemissoes" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
-            </a>
-            <a href="https://wa.me/5511969126575" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-            </a>
-          </div>
-          <span class="global-nav__sep" aria-hidden="true"></span>
-          <a class="global-nav__cta js-open-donation" href="#" role="button" aria-haspopup="dialog">Apoiar Projeto</a>
-        </div>
-
-        <!-- Hambúrguer mobile -->
-        <button class="global-nav__hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
-          <span></span>
-          <span></span>
-          <span></span>
+        <a class="site-nav__social" href="https://www.youtube.com/@simplesmentemissoes" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+        </a>
+        <a class="site-nav__cta" href="#apoiar">Apoiar</a>
+        <button class="site-nav__burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav-menu">
+          <span></span><span></span>
         </button>
-
       </div>
-
-      <!-- Menu mobile -->
-      <nav id="mobile-menu" class="global-nav__mobile-menu" aria-label="Menu mobile">
-        <a href="#missao">Nossa Missão</a>
-        <a href="#por-que-beja">Por que Beja</a>
-        <a href="#neno-liz">Neno e Liz</a>
-        <a href="#parceiros">Parceiros</a>
-        <a class="global-nav__mobile-cta js-open-donation" href="#" role="button" aria-haspopup="dialog">Apoiar Projeto</a>
-        <div class="global-nav__mobile-social">
-          <a href="https://www.instagram.com/simplesmentemissoes/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          </a>
-          <a href="https://www.youtube.com/@simplesmentemissoes" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
-          </a>
-          <a href="https://wa.me/5511969126575" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-          </a>
-        </div>
-      </nav>
     </nav>
+
+    <!-- Menu mobile -->
+    <div class="site-nav__menu" id="site-nav-menu" hidden>
+      <a href="#por-que-beja">Por que Beja</a>
+      <a href="#quem-somos">Neno e Liz</a>
+      <a href="#missao">Nossa Missão</a>
+      <a href="#parceiros">Parceiros</a>
+      <a class="site-nav__menu-cta" href="#apoiar">Quero apoiar</a>
+    </div>
   </header>
 
 
-  <main>
+  <main id="conteudo">
 
     <!-- ════════════════════════════════════════
-         HERO
+         HERO — vídeo de fundo + cartão recortado
     ════════════════════════════════════════ -->
-    <section id="inicio" class="hero" aria-label="Hero da Simplesmente Missões">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
 
-      <!-- Fundo: foto de Beja -->
       <div class="hero__bg" aria-hidden="true">
-        <img
-          src="img/context-img/cidade-beja.jpeg"
-          alt=""
-          width="1920"
-          height="1080"
-          loading="eager"
-          decoding="async"
-        >
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/MJKmUX4qOo0?autoplay=1&mute=1&controls=0&loop=1&playlist=MJKmUX4qOo0&start=10&rel=0&disablekb=1&modestbranding=1&iv_load_policy=3&fs=0&playsinline=1"
+          title="" allow="autoplay; encrypted-media" tabindex="-1"></iframe>
       </div>
-      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
 
-      <!-- Container: texto acima, vídeo + CTAs abaixo -->
-      <div class="hero__split">
+      <div class="hero__stage">
+        <article class="hero-card" id="hero-card">
 
-        <!-- Texto -->
-        <div class="hero__text">
-          <span class="hero__eyebrow">Projeto Beja · Portugal 2025</span>
-
-          <h1 class="hero__title">
-            Somos chamados<br>para alcançar Beja.
-          </h1>
-
-          <p class="hero__subtitle">
-            Revitalizando igrejas, apoiando imigrantes e alcançando estudantes
-            no sul de Portugal. Junte-se a esta jornada missionária.
-          </p>
-        </div>
-
-        <!-- Vídeo Beja + CTAs -->
-        <div class="hero__video">
-          <div class="hero__video-wrapper">
-            <video
-              class="hero__video-player"
-              src="videos/video-beja.mp4"
-              title="Simplesmente Missões em Beja, Portugal"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="auto"
-              poster="img/context-img/cidade-beja.jpeg"
-            >
-              Seu navegador não suporta a reprodução deste vídeo.
-            </video>
+          <div class="hero-card__media">
+            <img src="img/neno-liz.jpg" alt="Neno e Liz Bianchi, missionários enviados a Beja, Portugal" width="1024" height="539" fetchpriority="high">
           </div>
-          <div class="hero__actions">
-            <a class="btn btn--outline" href="#missao">Conhecer a Missão</a>
-            <a class="btn btn--primary js-open-donation" href="#" role="button" aria-haspopup="dialog">Apoiar Projeto</a>
+
+          <div class="hero-card__tab">
+            <img src="img/marca/Frame 1-5.png" alt="Simplesmente Missões" width="500" height="160">
           </div>
-        </div>
 
-      </div>
+          <div class="hero-card__panel">
+            <h1 id="hero-title" class="hero-card__title">
+              Somos chamados para revitalizar e plantar igrejas em
+              <em class="accent-italic">Beja, Portugal.</em>
+            </h1>
+            <p class="hero-card__lead">
+              Junte-se a nós nesta jornada missionária para alcançar vidas e transformar comunidades.
+            </p>
+            <a class="btn btn--dark" href="#apoiar">Quero apoiar a missão</a>
+          </div>
 
-    </section>
+          <div class="hero-card__badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Projeto Beja · 2025
+          </div>
 
-
-    <!-- ════════════════════════════════════════
-         STAT CARDS — Por que Beja (números)
-    ════════════════════════════════════════ -->
-    <section class="stat-section" aria-label="Números sobre Beja">
-      <div class="stat-cards">
-
-        <div class="stat-card fade-up">
-          <p class="stat-card__label">Habitantes</p>
-          <p class="stat-card__number">25<span class="stat-card__unit">mil</span></p>
-          <p class="stat-card__desc">pessoas em Beja e região</p>
-        </div>
-
-        <div class="stat-card fade-up fade-up--delay-2">
-          <p class="stat-card__label">Universitários</p>
-          <p class="stat-card__number">3<span class="stat-card__unit">mil+</span></p>
-          <p class="stat-card__desc">estudantes na universidade local</p>
-        </div>
-
-        <div class="stat-card fade-up fade-up--delay-4">
-          <p class="stat-card__label">Campo Missionário</p>
-          <p class="stat-card__number">
-            <svg class="stat-card__icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M10 2h4v6h6v4h-6v12h-4V12H4V8h6V2z" fill="currentColor"/>
-            </svg>
-          </p>
-          <p class="stat-card__desc">poucas igrejas evangélicas ativas na região</p>
-        </div>
-
+        </article>
       </div>
     </section>
 
 
     <!-- ════════════════════════════════════════
-         CTA — APOIAR PROJETO
+         POR QUE BEJA — cards dos desafios
     ════════════════════════════════════════ -->
-    <section id="apoiar" class="cta-section" aria-labelledby="apoiar-headline">
-      <div class="section-inner cta-section__inner">
+    <section id="por-que-beja" class="section challenges" aria-labelledby="challenges-title">
+      <div class="container">
 
-        <span class="cta-section__eyebrow">Como posso apoiar?</span>
-        <h2 id="apoiar-headline" class="cta-section__headline fade-up">
-          Junte-se a nós nesta jornada.
-        </h2>
-        <p class="cta-section__body fade-up fade-up--delay-1">
-          Para realizar este trabalho missionário em Portugal, precisamos de
-          parceiros que nos apoiem financeiramente e em oração.
-        </p>
-
-        <figure id="neno-liz" class="cta-section__photo fade-up fade-up--delay-2">
-          <img
-            src="img/neno-liz.jpg"
-            alt="Neno e Liz Bianchi, missionários em Beja, Portugal"
-            loading="lazy"
-            width="960"
-            height="640"
-          >
-        </figure>
-
-        <div class="cta-cards fade-up fade-up--delay-3">
-
-          <div class="cta-card">
-            <h3 class="cta-card__title">Apoio Financeiro</h3>
-            <p class="cta-card__body">
-              Sua contribuição financeira é fundamental para viabilizar nossa
-              missão em Portugal. Torne-se um mantenedor mensal ou faça uma
-              oferta pontual.
-            </p>
-          </div>
-
-          <div class="cta-card">
-            <h3 class="cta-card__title">Ore Por Nós</h3>
-            <p class="cta-card__body">
-              A oração é fundamental para o sucesso desta missão.
-              Comprometa-se a orar regularmente pelo nosso trabalho
-              em Beja e pelo campo missionário em Portugal.
-            </p>
-          </div>
-
-          <div class="cta-card">
-            <h3 class="cta-card__title">Divulgue o Projeto</h3>
-            <p class="cta-card__body">
-              Compartilhe nossa missão com sua igreja, amigos e familiares.
-              Quanto mais pessoas conhecerem o projeto, maiores as chances
-              de alcançarmos nosso objetivo.
-            </p>
-          </div>
-
-        </div>
-
-        <!-- Ações principais -->
-        <div class="cta-section__actions fade-up fade-up--delay-4">
-          <a class="btn btn--primary js-open-donation" href="#" role="button" aria-haspopup="dialog">
-            Apoiar Projeto
-          </a>
-          <a class="btn btn--outline" href="#missao">
-            Saiba Mais
-          </a>
-        </div>
-
-        <!-- Box de informações de oferta -->
-        <div class="oferta-box fade-up fade-up--delay-5">
-          <p class="oferta-box__label">Ofertas via PIX</p>
-          <p class="oferta-box__title">Chave PIX: idebeja@gmail.com</p>
-          <p class="oferta-box__body">
-            Projeto: Beja, Portugal 2025 &middot; Missionários Neno e Liz
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ════════════════════════════════════════
-         POR QUE BEJA — Story Section dark
-    ════════════════════════════════════════ -->
-    <section id="por-que-beja" class="story-section story-section--light" aria-labelledby="beja-headline">
-      <div class="section-inner section-inner--beja">
-
-        <span class="story-section__tag">Por que Beja?</span>
-        <h2 id="beja-headline" class="story-section__headline fade-up">
-          Uma cidade estratégica com grande necessidade espiritual.
-        </h2>
-        <p class="story-section__body fade-up fade-up--delay-1">
-          Beja é uma cidade no sul de Portugal com aproximadamente 25.000 habitantes
-          e uma crescente população de imigrantes e refugiados. Com mais de 3.000
-          estudantes universitários e poucas igrejas evangélicas ativas, a região
-          representa um campo missionário fértil e urgente.
-        </p>
-
-        <!-- Accordion Apple-style: lista à esquerda + imagem fixa à direita -->
-        <div class="beja-accordion fade-up fade-up--delay-2">
-
-          <!-- Coluna esquerda: lista accordion -->
-          <div class="beja-accordion__list" role="list">
-
-            <!-- Item 1 -->
-            <div class="beja-accord__item is-open" role="listitem" data-index="0">
-              <button class="beja-accord__trigger" aria-expanded="true">
-                <span class="beja-accord__title">Saúde Mental em Crise</span>
-                <svg class="beja-accord__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9"/>
-                </svg>
-              </button>
-              <div class="beja-accord__panel">
-                <p class="beja-accord__text">O Alentejo (e em especial Beja) é o distrito com <strong>maior índice de suicídios e depressão</strong> de Portugal. Uma cidade marcada por solidão, desemprego e falta de perspectiva: uma terra que precisa urgentemente da esperança do Evangelho.</p>
-                <div class="beja-accord__mobile-img">
-                  <img src="img/context-img/saude-mental.png" alt="Saúde mental e bem-estar em Beja" loading="lazy">
-                </div>
-              </div>
-            </div>
-
-            <!-- Item 2 -->
-            <div class="beja-accord__item" role="listitem" data-index="1">
-              <button class="beja-accord__trigger" aria-expanded="false">
-                <span class="beja-accord__title">Universitários Sem Alcance</span>
-                <svg class="beja-accord__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9"/>
-                </svg>
-              </button>
-              <div class="beja-accord__panel">
-                <p class="beja-accord__text"><strong>Nenhuma organização evangélica</strong> trabalha entre os 4.500 alunos universitários que estudam em Beja. Uma geração inteira de jovens, abertos, em formação sem nunca ter ouvido o Evangelho de forma intencional.</p>
-                <div class="beja-accord__mobile-img">
-                  <img src="img/context-img/universitarios.jpg" alt="Estudantes universitários em Beja" loading="lazy">
-                </div>
-              </div>
-            </div>
-
-            <!-- Item 3 -->
-            <div class="beja-accord__item" role="listitem" data-index="2">
-              <button class="beja-accord__trigger" aria-expanded="false">
-                <span class="beja-accord__title">Igrejas Pequenas e Fragilizadas</span>
-                <svg class="beja-accord__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9"/>
-                </svg>
-              </button>
-              <div class="beja-accord__panel">
-                <p class="beja-accord__text">As igrejas existentes na região são geralmente muito pequenas: <strong>50% têm menos de 25 membros</strong>. Lutam para sobreviver e registam poucas conversões e batismos. O corpo de Cristo em Beja precisa de reforço e colaboração.</p>
-                <div class="beja-accord__mobile-img">
-                  <img src="img/context-img/igreja-beja.png" alt="Igrejas locais em Beja" loading="lazy">
-                </div>
-              </div>
-            </div>
-
-            <!-- Item 4 -->
-            <div class="beja-accord__item" role="listitem" data-index="3">
-              <button class="beja-accord__trigger" aria-expanded="false">
-                <span class="beja-accord__title">Imigrantes de Nações Fechadas</span>
-                <svg class="beja-accord__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9"/>
-                </svg>
-              </button>
-              <div class="beja-accord__panel">
-                <p class="beja-accord__text">Residem em Beja indianos, nepaleses, tailandeses, paquistaneses, bengaleses e africanos de vários países, muitos vindos de <strong>nações com acesso muito restrito ao Evangelho</strong>. Beja tornou-se uma porta de entrada missional única.</p>
-                <div class="beja-accord__mobile-img">
-                  <img src="img/context-img/imigracao.png" alt="Comunidades imigrantes em Beja" loading="lazy">
-                </div>
-              </div>
-            </div>
-
-            <!-- Item 5 -->
-            <div class="beja-accord__item" role="listitem" data-index="4">
-              <button class="beja-accord__trigger" aria-expanded="false">
-                <span class="beja-accord__title">Vulnerabilidade Social Crescente</span>
-                <svg class="beja-accord__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9"/>
-                </svg>
-              </button>
-              <div class="beja-accord__panel">
-                <p class="beja-accord__text">O panorama social em Beja é descrito como <strong>"grave, caótico e descontrolado"</strong>. São cada vez mais os cidadãos africanos e asiáticos a deambular pelas ruas sem destino, sem trabalho e pedindo algo para comer. Uma necessidade real que abre portas para o serviço cristão.</p>
-                <div class="beja-accord__mobile-img">
-                  <img src="img/context-img/social.png" alt="Ação social e vulnerabilidade em Beja" loading="lazy">
-                </div>
-              </div>
-            </div>
-
-          </div><!-- /beja-accordion__list -->
-
-          <!-- Coluna direita: painel de imagem persistente (desktop/tablet) -->
-          <div class="beja-accordion__gallery" aria-hidden="true">
-            <div class="beja-accord__slide is-active" data-index="0">
-              <img src="img/context-img/saude-mental.png" alt="Saúde mental e bem-estar em Beja" loading="lazy">
-            </div>
-            <div class="beja-accord__slide" data-index="1">
-              <img src="img/context-img/universitarios.jpg" alt="Estudantes universitários em Beja" loading="lazy">
-            </div>
-            <div class="beja-accord__slide" data-index="2">
-              <img src="img/context-img/igreja-beja.png" alt="Igrejas locais em Beja" loading="lazy">
-            </div>
-            <div class="beja-accord__slide" data-index="3">
-              <img src="img/context-img/imigracao.png" alt="Comunidades imigrantes em Beja" loading="lazy">
-            </div>
-            <div class="beja-accord__slide" data-index="4">
-              <img src="img/context-img/social.png" alt="Ação social e vulnerabilidade em Beja" loading="lazy">
-            </div>
-          </div><!-- /beja-accordion__gallery -->
-
-        </div><!-- /beja-accordion -->
-
-      </div>
-    </section>
-
-
-    <!-- ════════════════════════════════════════
-         IMPORTÂNCIA DA MISSÃO — Story Section
-    ════════════════════════════════════════ -->
-    <section id="importancia-beja" class="story-section story-section--dark beja-importance" aria-labelledby="importancia-beja-headline">
-      <div class="section-inner">
-
-        <span class="story-section__tag">O Chamado</span>
-        <h2 id="importancia-beja-headline" class="story-section__headline fade-up">
-          A importância desta missão em Beja
-        </h2>
-
-        <div class="story-section__two-col beja-importance__grid fade-up fade-up--delay-1">
-
-          <div class="story-section__col-img">
-            <img
-              src="img/context-img/cidade-beja.jpeg"
-              alt="Vista da cidade de Beja, Alentejo, Portugal"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="story-section__col-text">
-            <p class="story-section__col-body">
-              Beja é uma cidade de grande herança cristã, mas também enfrenta desafios
-              como envelhecimento da população, isolamento social, saída de jovens,
-              fragilidade familiar e perda da prática religiosa.
-            </p>
-            <p class="story-section__col-body">
-              Por isso, evangelizar em Beja é mais do que anunciar uma mensagem:
-              é servir pessoas, acolher famílias, cuidar dos vulneráveis e levar
-              esperança onde há solidão, cansaço e distância de Deus.
-            </p>
-            <p class="story-section__col-body beja-importance__mission">
-              Nossa missão é contribuir para a renovação espiritual da cidade,
-              fortalecendo comunidades, alcançando vidas e apresentando Jesus como
-              fonte de fé, amor, reconciliação e esperança.
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ════════════════════════════════════════
-         NOSSA MISSÃO — Feature Cards 3 frentes
-    ════════════════════════════════════════ -->
-    <section id="missao" class="missao-section" aria-labelledby="missao-headline">
-      <div class="section-inner">
-
-        <div class="missao-section__header">
-          <span class="missao-section__eyebrow">Nossa Missão em Beja</span>
-          <h2 id="missao-headline" class="missao-section__title fade-up">
-            Três frentes de atuação.
+        <header class="section-head section-head--center reveal">
+          <span class="eyebrow">Por que Beja</span>
+          <h2 id="challenges-title" class="section-title">
+            Beja é um <mark class="mark">campo fértil,</mark> mas vive
+            <em class="accent-italic">desafios urgentes</em> agora:
           </h2>
-        </div>
+        </header>
 
-        <div class="missao-cards fade-up fade-up--delay-1">
+        <div class="challenge-grid">
 
-          <article class="missao-card">
-            <div class="missao-card__img-wrap">
-              <img src="img/context-img/evangelismo-leiria.webp" alt="Revitalização de igrejas em Beja" loading="lazy">
+          <!-- 01 — Saúde mental -->
+          <article class="challenge-card challenge-card--tall challenge-card--navy reveal" style="--d: 0">
+            <div class="challenge-card__visual challenge-card__visual--photo">
+              <img src="img/context-img/saudemental.webp" alt="" loading="lazy" width="860" height="471">
+              <span class="challenge-card__chip">Alentejo · Portugal</span>
+              <div class="rank-badge" aria-hidden="true">
+                <span class="rank-badge__num">1º</span>
+                <span class="rank-badge__label">em suicídios e depressão no país</span>
+              </div>
             </div>
-            <div class="missao-card__body">
-              <h3 class="missao-card__title">Revitalização e Plantação</h3>
-              <p class="missao-card__text">
-                Trabalharemos na revitalização de igrejas existentes e na plantação
-                de novas comunidades de fé em Beja e região, fortalecendo o corpo
-                de Cristo no sul de Portugal.
-              </p>
-            </div>
+            <p class="challenge-card__text">
+              <strong>Saúde mental em crise.</strong> O Alentejo, e em especial Beja, é o distrito com o maior
+              índice de suicídios e depressão de Portugal: solidão, desemprego e falta de perspectiva.
+            </p>
+            <span class="challenge-card__num" aria-hidden="true">01</span>
           </article>
 
-          <article class="missao-card">
-            <div class="missao-card__img-wrap">
-              <img src="img/context-img/imigrantes.jpg" alt="Apoio a imigrantes em Beja" loading="lazy">
+          <!-- 02 — Universitários -->
+          <article class="challenge-card challenge-card--accent reveal" style="--d: 1">
+            <div class="challenge-card__visual">
+              <div class="mini-ui">
+                <div class="mini-ui__head"><span>Universidade local</span><span>Beja</span></div>
+                <div class="mini-ui__row">
+                  <span class="mini-ui__label">Estudantes</span>
+                  <span class="mini-ui__value">3.000+</span>
+                </div>
+                <div class="mini-ui__bar"><span style="--w: 100%"></span></div>
+                <div class="mini-ui__row">
+                  <span class="mini-ui__label">Organizações evangélicas no campus</span>
+                  <span class="mini-ui__value">0</span>
+                </div>
+                <div class="mini-ui__bar mini-ui__bar--empty"><span style="--w: 2%"></span></div>
+              </div>
             </div>
-            <div class="missao-card__body">
-              <h3 class="missao-card__title">Apoio a Imigrantes</h3>
-              <p class="missao-card__text">
-                Cuidaremos de imigrantes e refugiados em Beja, oferecendo suporte
-                espiritual, emocional e prático para sua integração e acolhida
-                na nova terra.
-              </p>
-            </div>
+            <p class="challenge-card__text">
+              <strong>Universitários sem alcance.</strong> Nenhuma organização evangélica trabalha entre os
+              estudantes de Beja: uma geração aberta e em formação.
+            </p>
+            <span class="challenge-card__num" aria-hidden="true">02</span>
           </article>
 
-          <article class="missao-card">
-            <div class="missao-card__img-wrap">
-              <img src="img/context-img/evangelismo.png" alt="Evangelismo universitário em Beja" loading="lazy">
+          <!-- 03 — Igrejas pequenas -->
+          <article class="challenge-card challenge-card--soft reveal" style="--d: 2">
+            <div class="challenge-card__visual">
+              <div class="mini-ui mini-ui--light">
+                <div class="mini-ui__head"><span>Igrejas da região</span><span>membros</span></div>
+                <div class="dot-grid" aria-hidden="true">
+                  <span class="is-on"></span><span class="is-on"></span><span class="is-on"></span><span class="is-on"></span><span class="is-on"></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="mini-ui__legend"><i></i> 50% com menos de 25 membros</div>
+              </div>
             </div>
-            <div class="missao-card__body">
-              <h3 class="missao-card__title">Evangelismo Universitário</h3>
-              <p class="missao-card__text">
-                Alcançaremos os mais de 3.000 estudantes da universidade local
-                através de projetos evangelísticos, grupos de discipulado e
-                relacionamentos de proximidade.
-              </p>
+            <p class="challenge-card__text">
+              <strong>Igrejas pequenas e fragilizadas.</strong> Metade tem menos de 25 membros e luta para
+              sobreviver, com poucas conversões e batismos.
+            </p>
+            <span class="challenge-card__num" aria-hidden="true">03</span>
+          </article>
+
+          <!-- 04 — Imigrantes -->
+          <article class="challenge-card challenge-card--deep reveal" style="--d: 3">
+            <div class="chip-cloud" aria-hidden="true">
+              <span>Índia</span><span>Nepal</span><span>Tailândia</span><span>Paquistão</span><span>Bangladesh</span><span>África</span>
             </div>
+            <p class="challenge-card__text">
+              <strong>Imigrantes de nações fechadas.</strong> Muitos vêm de países com acesso muito restrito
+              ao Evangelho. Beja virou uma porta de entrada missional única.
+            </p>
+            <span class="challenge-card__num" aria-hidden="true">04</span>
+          </article>
+
+          <!-- 05 — Vulnerabilidade social -->
+          <article class="challenge-card challenge-card--card reveal" style="--d: 4">
+            <p class="challenge-card__quote" aria-hidden="true">“grave, caótico e descontrolado”</p>
+            <p class="challenge-card__text">
+              <strong>Vulnerabilidade social crescente.</strong> É assim que o panorama social de Beja é
+              descrito: pessoas nas ruas, sem trabalho e sem ter o que comer.
+            </p>
+            <span class="challenge-card__num" aria-hidden="true">05</span>
           </article>
 
         </div>
@@ -500,43 +213,221 @@
 
 
     <!-- ════════════════════════════════════════
-         BENTO GALLERY — Imagens do campo
+         CITAÇÃO — faixa de destaque com revelação por rolagem
     ════════════════════════════════════════ -->
-    <section class="bento-section" aria-label="Imagens do campo missionário">
-      <div class="section-inner--wide">
+    <section class="quote-band" aria-labelledby="quote-title">
+      <div class="container">
 
-        <span class="bento-section__tag">O Campo</span>
-        <h2 class="bento-section__headline fade-up">Beja nos aguarda.</h2>
+        <p class="quote-band__kicker reveal">Quem envia também faz missão.</p>
 
-        <div class="bento-grid" id="bento-grid">
+        <blockquote class="quote" id="quote-title">
+          <span class="quote__line quote__line--1">“E como ouvirão,</span>
+          <span class="quote__line quote__line--2">se não há quem pregue?</span>
+          <span class="quote__line quote__line--3 accent-italic">E como pregarão,</span>
+          <span class="quote__line quote__line--4">se não forem</span>
+          <span class="quote__line quote__line--5 accent-italic">enviados?”</span>
+        </blockquote>
 
-          <button type="button" class="bento-cell bento-cell--wide fade-up" aria-expanded="false" aria-label="Ampliar: Panorama da cidade de Beja, Alentejo">
-            <img src="img/context-img/cidade-beja.jpeg" alt="" loading="lazy" draggable="false">
-          </button>
-
-          <button type="button" class="bento-cell bento-cell--tall fade-up fade-up--delay-1" aria-expanded="false" aria-label="Ampliar: Vista aérea de Beja">
-            <img src="img/context-img/foto-beja-cidade.png" alt="" loading="lazy" draggable="false">
-          </button>
-
-          <button type="button" class="bento-cell fade-up fade-up--delay-2" aria-expanded="false" aria-label="Ampliar: Centro histórico de Beja">
-            <img src="img/context-img/beja.png" alt="" loading="lazy" draggable="false">
-          </button>
-
-          <button type="button" class="bento-cell fade-up fade-up--delay-3" aria-expanded="false" aria-label="Ampliar: Igreja em Beja">
-            <img src="img/context-img/igreja-beja.png" alt="" loading="lazy" draggable="false">
-          </button>
-
-          <button type="button" class="bento-cell bento-cell--wide fade-up fade-up--delay-4" aria-expanded="false" aria-label="Ampliar: Jovens na missão em Beja">
-            <img src="img/neno-liz-fotos/jovens-missao_melhorada_2x.jpg" alt="" loading="lazy" draggable="false">
-          </button>
-
-          <button type="button" class="bento-cell fade-up fade-up--delay-5" aria-expanded="false" aria-label="Ampliar: Culto em Beja">
-            <img src="img/neno-liz-fotos/culto-beja_melhorada_2x.jpg" alt="" loading="lazy" draggable="false">
-          </button>
-
+        <div class="quote-band__foot reveal">
+          <a class="btn btn--primary" href="#apoiar">Quero enviar com vocês</a>
+          <div class="quote-band__ref">
+            <img src="img/marca/Frame 1-4.png" alt="" width="160" height="160" loading="lazy">
+            <div>
+              <strong>Romanos 10.14–15</strong>
+              <span>A base do nosso chamado</span>
+            </div>
+          </div>
         </div>
 
-        <div class="bento-cursor" id="bento-cursor" aria-hidden="true"></div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         QUEM SOMOS — Neno e Liz
+    ════════════════════════════════════════ -->
+    <section id="quem-somos" class="section about" aria-labelledby="about-title">
+      <div class="container about__grid">
+
+        <header class="about__head reveal">
+          <span class="eyebrow">Quem somos</span>
+          <h2 id="about-title" class="section-title section-title--left">
+            Um casal chamado a servir
+            <mark class="mark"><em class="accent-italic">entre Brasil e Portugal</em></mark>.
+          </h2>
+        </header>
+
+        <div class="about__body">
+          <p class="reveal" style="--d: 1">
+            Somos membros da Igreja Batista do Povo, Sede Vila Mariana, em São Paulo. Ao longo dos anos,
+            servimos em discipulado, aconselhamento bíblico e liderança de pequenos grupos.
+          </p>
+          <p class="reveal" style="--d: 2">
+            Nossa formação inclui os três anos da Escola Bíblica Ministerial (EBM), além de capacitação para
+            o ministério Lares de Paz e aconselhamento bíblico. Neno é professor de Maturidade Cristã na EBM.
+            Liz é formada em ministério feminino pelo Seminário Teológico Evangélico Betel Brasileiro.
+          </p>
+
+          <p class="pill-note reveal" style="--d: 3">
+            <img src="img/marca/Frame 1-4.png" alt="" width="160" height="160" loading="lazy">
+            <em>Já servimos em Sesimbra, Portugal, revitalizando uma igreja local.</em>
+          </p>
+
+          <p class="reveal" style="--d: 4">
+            Também fomos presidentes do capítulo da Adhonep em Vila Mariana, SP. Agora, Beja é o próximo
+            passo do chamado que Deus colocou em nossas mãos.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         NOSSA MISSÃO — carrossel com cartão central selecionável
+    ════════════════════════════════════════ -->
+    <section id="missao" class="section mission" aria-labelledby="mission-title">
+      <div class="container container--narrow">
+        <header class="section-head section-head--center reveal">
+          <span class="eyebrow">Nossa missão em Beja</span>
+          <h2 id="mission-title" class="section-title">
+            Revitalizar e plantar igrejas, acolher imigrantes e alcançar universitários para
+            <mark class="mark"><em class="accent-italic">transformar comunidades</em></mark>.
+          </h2>
+          <p class="section-lead">
+            Vamos fortalecer as igrejas que já existem e plantar novas comunidades de fé em Beja e região.
+            Cuidaremos de imigrantes e refugiados com suporte espiritual, emocional e prático, e alcançaremos
+            os mais de 3.000 universitários com projetos evangelísticos e discipulado.
+          </p>
+          <p class="section-lead">
+            Toque nos cartões para ver as fotos do trabalho em Beja, assistir ao vídeo de cada pastor que apoia o projeto ou conhecer cada frente da missão.
+          </p>
+        </header>
+      </div>
+
+      <div class="showcase reveal" id="showcase">
+
+        <!-- Faixa que rola atrás -->
+        <div class="showcase__rail" aria-label="Vídeos e frentes da missão">
+          <ul class="showcase__track" role="list">
+
+            <li><button class="tile" type="button" data-type="video" data-id="2-2OYeNFFY4" data-title="Por que missões em Beja?" data-sub="Neno e Liz">
+              <img src="https://i.ytimg.com/vi/2-2OYeNFFY4/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Por que Beja?</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="photo" data-src="img/carrossel/culto-beja.jpg" data-alt="Culto na igreja em Beja" data-title="Culto em Beja" data-sub="Beja, Portugal">
+              <img src="img/carrossel/culto-beja.jpg" alt="" loading="lazy">
+              <span class="tile__label">Culto em Beja</span>
+            </button></li>
+
+            <li><button class="tile tile--type tile--accent" type="button" data-type="text" data-title="Revitalização e plantação" data-sub="Frente 1" data-text="Trabalharemos na revitalização de igrejas existentes e na plantação de novas comunidades de fé em Beja e região, fortalecendo o corpo de Cristo no sul de Portugal.">
+              <span class="tile__kicker">Frente 1</span>
+              <span class="tile__big">Revitalizar <em>e plantar</em></span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="video" data-id="A-Kick0s7Nc" data-title="Pr. Ivener Soler" data-sub="Apoio ao projeto">
+              <img src="https://i.ytimg.com/vi/A-Kick0s7Nc/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Pr. Ivener Soler</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="photo" data-src="img/carrossel/celula-beja.jpg" data-alt="Grupo reunido numa célula em Beja" data-title="Célula em Beja" data-sub="Beja, Portugal">
+              <img src="img/carrossel/celula-beja.jpg" alt="" loading="lazy">
+              <span class="tile__label">Célula em Beja</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="video" data-id="dVV5as3FJgs" data-title="Pr. Hernandes Dias Lopes" data-sub="Apoio ao projeto">
+              <img src="https://i.ytimg.com/vi/dVV5as3FJgs/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Pr. Hernandes Dias Lopes</span>
+            </button></li>
+
+            <li><button class="tile tile--type tile--navy" type="button" data-type="text" data-title="Apoio a imigrantes" data-sub="Frente 2" data-text="Cuidaremos de imigrantes e refugiados em Beja, oferecendo suporte espiritual, emocional e prático para sua integração e acolhida na nova terra.">
+              <span class="tile__kicker">Frente 2</span>
+              <span class="tile__big">Acolher <em>imigrantes</em></span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="photo" data-src="img/carrossel/jovens-missao.jpg" data-alt="Jovens da missão reunidos à beira-mar" data-title="Jovens na missão" data-sub="Portugal">
+              <img src="img/carrossel/jovens-missao.jpg" alt="" loading="lazy">
+              <span class="tile__label">Jovens na missão</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="video" data-id="jaRdujI3eSs" data-title="Pr. Robério Alves" data-sub="Apoio ao projeto">
+              <img src="https://i.ytimg.com/vi/jaRdujI3eSs/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Pr. Robério Alves</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="video" data-id="79FgEIggSE8" data-title="Missão Sesimbra 2018" data-sub="Neno e Liz em Portugal">
+              <img src="https://i.ytimg.com/vi/79FgEIggSE8/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Sesimbra 2018</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="photo" data-src="img/carrossel/apoio-ibp.jpg" data-alt="Irmãos da Igreja Batista do Povo" data-title="Igreja Batista do Povo" data-sub="Quem nos envia">
+              <img src="img/carrossel/apoio-ibp.jpg" alt="" loading="lazy">
+              <span class="tile__label">Igreja Batista do Povo</span>
+            </button></li>
+
+            <li><button class="tile tile--type tile--soft" type="button" data-type="text" data-title="Evangelismo universitário" data-sub="Frente 3" data-text="Alcançaremos os mais de 3.000 estudantes da universidade local através de projetos evangelísticos, grupos de discipulado e relacionamentos de proximidade.">
+              <span class="tile__kicker">Frente 3</span>
+              <span class="tile__big">Alcançar <em>universitários</em></span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="video" data-id="pH3VBakyiHY" data-title="Pr. Jonas Neves" data-sub="Apoio ao projeto">
+              <img src="https://i.ytimg.com/vi/pH3VBakyiHY/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Pr. Jonas Neves</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="photo" data-src="img/carrossel/encontro-celula.jpg" data-alt="Encontro de célula numa casa em Beja" data-title="Encontro de célula" data-sub="Beja, Portugal">
+              <img src="img/carrossel/encontro-celula.jpg" alt="" loading="lazy">
+              <span class="tile__label">Encontro de célula</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="video" data-id="0U6zcA8knk8" data-title="Pr. Paulo Frutuoso" data-sub="Apoio ao projeto">
+              <img src="https://i.ytimg.com/vi/0U6zcA8knk8/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Pr. Paulo Frutuoso</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="photo" data-src="img/carrossel/apoio-pastoral.jpg" data-alt="Pastores que apoiam a missão" data-title="Apoio pastoral" data-sub="Quem caminha conosco">
+              <img src="img/carrossel/apoio-pastoral.jpg" alt="" loading="lazy">
+              <span class="tile__label">Apoio pastoral</span>
+            </button></li>
+
+            <li><button class="tile" type="button" data-type="video" data-id="WgOKx5trBjs" data-title="Missão Sesimbra 2018" data-sub="Em unidade">
+              <img src="https://i.ytimg.com/vi/WgOKx5trBjs/maxresdefault.jpg" alt="" loading="lazy">
+              <span class="tile__label">Em unidade</span>
+            </button></li>
+
+          </ul>
+        </div>
+
+        <!-- Cartão central -->
+        <div class="showcase__focus" aria-live="polite">
+          <div class="focus-card">
+            <div class="focus-card__screen" id="focus-screen">
+              <button class="focus-card__play" type="button" id="focus-play" data-id="2-2OYeNFFY4" aria-label="Assistir: Por que missões em Beja?">
+                <img id="focus-thumb" src="https://i.ytimg.com/vi/2-2OYeNFFY4/maxresdefault.jpg" alt="">
+                <span class="focus-card__play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+                </span>
+              </button>
+              <img class="focus-card__photo" id="focus-photo" src="" alt="" hidden>
+              <div class="focus-card__textpanel" id="focus-textpanel" hidden>
+                <span class="focus-card__kicker" id="focus-kicker"></span>
+                <p class="focus-card__text" id="focus-text"></p>
+              </div>
+            </div>
+            <div class="focus-card__bar">
+              <img src="img/marca/Frame 1-4.png" alt="" width="160" height="160">
+              <div class="focus-card__meta">
+                <strong id="focus-title">Por que missões em Beja?</strong>
+                <span id="focus-sub">Neno e Liz</span>
+              </div>
+              <a class="focus-card__cta" href="#apoiar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                Apoiar
+              </a>
+            </div>
+          </div>
+        </div>
 
       </div>
     </section>
@@ -545,53 +436,122 @@
     <!-- ════════════════════════════════════════
          PARCEIROS
     ════════════════════════════════════════ -->
-    <section id="parceiros" class="partners-section" aria-labelledby="parceiros-headline">
-      <div class="section-inner">
+    <section id="parceiros" class="partners" aria-labelledby="partners-title">
+      <div class="container">
+        <p id="partners-title" class="partners__title reveal">Enviados e apoiados por</p>
+        <ul class="partners__list reveal" role="list" style="--d: 1">
+          <li><img class="partners__logo--tall" src="img/levamos.png" alt="MEVIC, Missão Evangélica de Vida e Crescimento" width="339" height="183" loading="lazy"></li>
+          <li><img src="img/logo-ibp.webp" alt="Igreja Batista do Povo" width="790" height="200" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
 
-        <span class="partners-section__tag">Parceiros</span>
-        <h2 id="parceiros-headline" class="partners-section__headline fade-up">
-          Juntos nesta missão.
-        </h2>
 
-        <div class="partners-grid fade-up fade-up--delay-1">
+    <!-- ════════════════════════════════════════
+         BANNER — imagem antes do formulário + números
+    ════════════════════════════════════════ -->
+    <section class="banner" aria-labelledby="banner-title">
+      <div class="banner__frame reveal">
+        <img class="banner__img" src="img/context-img/cidade-beja.jpeg" alt="Vista aérea de Beja, com o castelo e os telhados do centro histórico" width="1500" height="1001" loading="lazy">
+        <div class="banner__shade" aria-hidden="true"></div>
 
-          <div class="partner-item">
-            <img class="partner-item__logo" src="img/levamos.png" alt="MEVIC, Missão Evangélica de Vida e Crescimento">
-            <span class="partner-item__name">MEVIC</span>
+        <div class="banner__content">
+          <div class="banner__copy">
+            <span class="eyebrow eyebrow--light">Projeto Beja · Portugal</span>
+            <h2 id="banner-title" class="banner__title">
+              Juntos, chegamos <em class="accent-italic">muito mais longe.</em>
+            </h2>
           </div>
 
-          <div class="partner-divider" aria-hidden="true"></div>
-
-          <div class="partner-item">
-            <img class="partner-item__logo partner-item__logo--ibp" src="img/logo-ibp.webp" alt="Igreja Batista do Povo">
-            <span class="partner-item__name">Igreja Batista do Povo</span>
-          </div>
-
+          <dl class="banner__stats">
+            <div class="stat">
+              <dt class="stat__label">habitantes em Beja</dt>
+              <dd class="stat__num"><span data-count="25">25</span> mil</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">universitários sem alcance</dt>
+              <dd class="stat__num"><span data-count="3">3</span> mil+</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">nações entre os imigrantes</dt>
+              <dd class="stat__num">Várias</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
 
     <!-- ════════════════════════════════════════
-         CONVITE — Doação (antes do footer)
+         APOIAR — formulário
     ════════════════════════════════════════ -->
-    <section class="donate-invite" aria-labelledby="donate-invite-headline">
-      <div class="section-inner donate-invite__inner">
-        <span class="donate-invite__eyebrow">Apoie a missão</span>
-        <h2 id="donate-invite-headline" class="donate-invite__headline fade-up">
-          Sua doação viabiliza o trabalho em Beja.
-        </h2>
-        <p class="donate-invite__body fade-up fade-up--delay-1">
-          Torne-se mantenedor mensal ou faça uma oferta pontual via PIX.
-        </p>
-        <a
-          class="btn btn--primary js-open-donation fade-up fade-up--delay-2"
-          href="#"
-          role="button"
-          aria-haspopup="dialog"
-        >
-          Doar via PIX
-        </a>
+    <section id="apoiar" class="support" aria-labelledby="support-title">
+      <div class="container support__grid">
+
+        <div class="support__copy reveal">
+          <img class="support__icon" src="img/marca/Frame 1-4.png" alt="" width="160" height="160" loading="lazy">
+          <h2 id="support-title" class="support__title">
+            Esta missão não se faz <em class="accent-italic">sozinha.</em>
+          </h2>
+          <p class="support__lead">
+            Para realizar este trabalho em Portugal, precisamos de parceiros que nos apoiem financeiramente e em
+            oração. Deixe seus dados e falamos com você pelo WhatsApp, sem compromisso.
+          </p>
+
+          <ul class="support__ways" role="list">
+            <li><strong>Apoio financeiro</strong> Seja mantenedor mensal ou faça uma oferta pontual.</li>
+            <li><strong>Ore por nós</strong> Comprometa-se a orar regularmente pelo trabalho em Beja.</li>
+            <li><strong>Divulgue</strong> Compartilhe o projeto com sua igreja, amigos e família.</li>
+          </ul>
+
+          <div class="support__actions">
+            <button class="btn btn--primary js-open-donation" type="button" aria-haspopup="dialog">Doar via PIX</button>
+            <p class="support__note">Chave PIX: idebeja@gmail.com · Projeto Beja, Portugal 2025</p>
+          </div>
+        </div>
+
+        <form class="form-card reveal" id="support-form" style="--d: 1" novalidate>
+          <div class="field">
+            <label for="f-nome">Nome <span aria-hidden="true">*</span></label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="field">
+            <label for="f-forma">Como quer apoiar <span aria-hidden="true">*</span></label>
+            <select id="f-forma" name="forma" required>
+              <option value="">Selecione...</option>
+              <option>Oferta mensal (mantenedor)</option>
+              <option>Oferta pontual</option>
+              <option>Orar pela missão</option>
+              <option>Apresentar o projeto na minha igreja</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="f-igreja">Sua igreja</label>
+            <input id="f-igreja" name="igreja" type="text" placeholder="Nome e cidade (opcional)">
+          </div>
+
+          <div class="field">
+            <label for="f-email">E-mail <span aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required>
+          </div>
+
+          <div class="field">
+            <label for="f-whats">WhatsApp <span aria-hidden="true">*</span></label>
+            <div class="field__phone">
+              <select id="f-ddi" name="ddi" aria-label="Código do país">
+                <option value="+55">BR +55</option>
+                <option value="+351">PT +351</option>
+              </select>
+              <input id="f-whats" name="whatsapp" type="tel" autocomplete="tel-national" placeholder="(11) 90000-0000" required>
+            </div>
+          </div>
+
+          <button class="btn btn--submit" type="submit">Quero apoiar</button>
+          <p class="form-card__hint" id="form-hint">Ao enviar, abrimos uma conversa no WhatsApp com a sua mensagem pronta.</p>
+        </form>
+
       </div>
     </section>
 
@@ -601,205 +561,94 @@
   <!-- ════════════════════════════════════════
        FOOTER
   ════════════════════════════════════════ -->
-  <footer class="site-footer" role="contentinfo">
-    <div class="section-inner">
+  <footer class="footer">
+    <div class="footer__inner">
 
-      <div class="site-footer__inner">
-
-        <!-- Brand -->
-        <div class="footer-brand">
-          <img class="footer-brand__logo" src="img/marca/Frame 1-1.png" alt="Simplesmente Missões">
-          <p class="footer-brand__desc">
-            Missionários Neno e Liz Bianchi em Beja, Portugal.
-            Revitalizando igrejas, alcançando estudantes e
-            acolhendo imigrantes.
-          </p>
-          <div class="footer-brand__social">
-            <a href="https://www.instagram.com/simplesmentemissoes/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social-btn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <a href="https://www.youtube.com/@simplesmentemissoes" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="footer-social-btn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
-            </a>
-            <a href="https://wa.me/5511969126575" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer-social-btn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Navegação -->
-        <div class="footer-col">
-          <p class="footer-col__title">Navegação</p>
-          <nav class="footer-col__links" aria-label="Links do footer">
-            <a href="#missao">Nossa Missão</a>
-            <a href="#por-que-beja">Por que Beja</a>
-            <a href="#neno-liz">Neno e Liz</a>
-            <a href="#parceiros">Parceiros</a>
-          </nav>
-        </div>
-
-        <!-- Apoiar -->
-        <div class="footer-col">
-          <p class="footer-col__title">Apoiar</p>
-          <nav class="footer-col__links" aria-label="Formas de apoio">
-            <a class="js-open-donation" href="#" role="button" aria-haspopup="dialog">Apoio Financeiro (PIX)</a>
-            <a href="#apoiar">Orar pelo Projeto</a>
-            <a href="#apoiar">Divulgar a Missão</a>
-          </nav>
-        </div>
-
-        <!-- Parceiros -->
-        <div class="footer-col">
-          <p class="footer-col__title">Parceiros</p>
-          <nav class="footer-col__links" aria-label="Parceiros institucionais">
-            <a href="#parceiros">MEVIC</a>
-            <a href="#parceiros">Igreja Batista do Povo</a>
-          </nav>
-        </div>
-
+      <div class="footer__brand">
+        <img src="img/marca/Frame 1-1.png" alt="Simplesmente Missões" width="500" height="160" loading="lazy">
+        <p>
+          Neno e Liz Bianchi<br>
+          Missionários em Beja, Portugal<br>
+          Projeto Beja · Portugal 2025
+        </p>
+        <a href="https://wa.me/5511969126575" target="_blank" rel="noopener noreferrer">+55 11 96912-6575</a>
       </div>
 
-      <div class="site-footer__bottom">
-        <p class="site-footer__copy">
-          &copy; 2025 Simplesmente Missões · Neno e Liz Bianchi · Projeto Beja, Portugal
-        </p>
-        <p class="site-footer__copy">
-          Apoiado por MEVIC &middot; Igreja Batista do Povo
-        </p>
+      <nav class="footer__col" aria-label="Navegação do rodapé">
+        <p class="footer__label">Navegação</p>
+        <a href="#por-que-beja">Por que Beja</a>
+        <a href="#quem-somos">Neno e Liz</a>
+        <a href="#missao">Nossa Missão</a>
+        <a href="#apoiar">Apoiar</a>
+        <button class="footer__link js-open-donation" type="button" aria-haspopup="dialog">Doar via PIX</button>
+      </nav>
+
+      <div class="footer__col">
+        <p class="footer__label">Redes sociais</p>
+        <a href="https://www.instagram.com/simplesmentemissoes/" target="_blank" rel="noopener noreferrer">Instagram @simplesmentemissoes</a>
+        <a href="https://www.youtube.com/@simplesmentemissoes" target="_blank" rel="noopener noreferrer">YouTube @simplesmentemissoes</a>
+        <a href="https://wa.me/5511969126575" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+
+      <div class="footer__col">
+        <p class="footer__label">Parceiros</p>
+        <span>MEVIC</span>
+        <span>Igreja Batista do Povo</span>
       </div>
 
     </div>
+
+    <div class="footer__bottom">
+      <span>Simplesmente Missões © <span id="year">2026</span></span>
+      <span>Apoiado por MEVIC · Igreja Batista do Povo</span>
+    </div>
+
+    <p class="footer__wordmark" aria-hidden="true"><em>simplesmente</em> missões</p>
   </footer>
 
 
   <!-- ════════════════════════════════════════
        WHATSAPP — contato fixo
   ════════════════════════════════════════ -->
-  <a
-    class="whatsapp-fab"
-    href="https://wa.link/g4keza"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Fale conosco no WhatsApp — apoiar a missão em Beja"
-  >
-    <svg class="whatsapp-fab__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-    </svg>
+  <a class="whatsapp-fab" href="https://wa.me/5511969126575" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
 
   <!-- ════════════════════════════════════════
        MODAL — Doação via PIX
   ════════════════════════════════════════ -->
-  <div class="donation-modal" id="donation-modal" role="dialog" aria-modal="true" aria-labelledby="donation-modal-pix-title" hidden>
+  <div class="donation-modal" id="donation-modal" role="dialog" aria-modal="true" aria-labelledby="donation-modal-title" hidden>
     <div class="donation-modal__overlay" id="donation-modal-overlay"></div>
 
     <div class="donation-modal__panel">
-
-      <button class="donation-modal__close" id="donation-modal-close" type="button" aria-label="Fechar modal">
+      <button class="donation-modal__close" id="donation-modal-close" type="button" aria-label="Fechar">
         <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
 
-      <div class="donation-modal__pix" id="donation-modal-pix-screen">
+      <span class="eyebrow">Projeto Beja · Portugal 2025</span>
+      <h2 class="donation-modal__title" id="donation-modal-title">Doe via <em class="accent-italic">PIX</em></h2>
+      <p class="donation-modal__body">
+        Escaneie o QR code ou copie o código abaixo. Chave PIX:
+        <strong>idebeja@gmail.com</strong> (Elizabeth Guimaraes Bianchi).
+      </p>
 
-        <h2 class="donation-modal__title" id="donation-modal-pix-title">
-          Doação via PIX
-        </h2>
-        <p class="donation-modal__body">
-          Escaneie o QR code ou copie o código abaixo. Chave PIX:
-          <strong>idebeja@gmail.com</strong>
-          (Elizabeth Guimaraes Bianchi).
-        </p>
-
-        <div class="donation-modal__qr-wrapper">
-          <img
-            src="img/qrcode/qrcode-donate.jpeg"
-            alt="QR Code PIX para doação — idebeja@gmail.com"
-            class="donation-modal__qr"
-            width="317"
-            height="217"
-            loading="lazy"
-          >
-        </div>
-
-        <div class="donation-modal__copy-row">
-          <input
-            class="donation-modal__copy-input"
-            type="text"
-            id="modal-pix-code"
-            value="00020126390014BR.GOV.BCB.PIX0117idebeja@gmail.com5204000053039865802BR5925Elizabeth Guimaraes Bianc6009SAO PAULO62140510bFCbM2IzAX6304BA09"
-            readonly
-            aria-label="Código PIX copia e cola"
-          >
-          <button
-            class="donation-modal__copy-btn"
-            id="modal-pix-copy-btn"
-            type="button"
-            aria-label="Copiar código PIX"
-            title="Copiar código PIX"
-          >
-            <svg class="donation-modal__copy-icon donation-modal__copy-icon--copy" viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
-            </svg>
-            <svg class="donation-modal__copy-icon donation-modal__copy-icon--check" viewBox="0 0 24 24" aria-hidden="true" hidden>
-              <polyline points="20 6 9 17 4 12"/>
-            </svg>
-          </button>
-        </div>
-
-        <p class="donation-modal__notice">
-          <svg viewBox="0 0 24 24" aria-hidden="true" class="donation-modal__notice-icon"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 8v4M12 16h.01"/></svg>
-          Verifique se a conta de destino está correta antes de confirmar o pagamento.
-        </p>
-
+      <div class="donation-modal__qr-wrap">
+        <img class="donation-modal__qr" src="img/qrcode/qrcode-donate.jpeg" alt="QR code PIX para doação, chave idebeja@gmail.com" width="320" height="320" loading="lazy">
       </div>
 
+      <div class="donation-modal__copy">
+        <input class="donation-modal__code" id="pix-code" type="text" readonly aria-label="Código PIX copia e cola"
+          value="00020126390014BR.GOV.BCB.PIX0117idebeja@gmail.com5204000053039865802BR5925Elizabeth Guimaraes Bianc6009SAO PAULO62140510bFCbM2IzAX6304BA09">
+        <button class="btn btn--primary donation-modal__copy-btn" id="pix-copy" type="button">Copiar código</button>
+      </div>
+      <p class="donation-modal__status" id="pix-status" role="status" aria-live="polite"></p>
+
+      <p class="donation-modal__notice">Confira se a conta de destino está correta antes de confirmar o pagamento.</p>
     </div>
   </div>
 
 
-  <!-- JavaScript -->
-  <script>
-    /* Fallback imediato: abre o modal PIX mesmo se main.js estiver em cache antigo */
-    (function () {
-      function openPixModal() {
-        var modal = document.getElementById('donation-modal');
-        var pix = document.getElementById('donation-modal-pix-screen');
-        if (!modal) return;
-        if (pix) pix.hidden = false;
-        modal.hidden = false;
-        modal.removeAttribute('hidden');
-        modal.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closePixModal() {
-        var modal = document.getElementById('donation-modal');
-        if (!modal) return;
-        modal.hidden = true;
-        modal.setAttribute('hidden', '');
-        modal.style.display = '';
-        document.body.style.overflow = '';
-      }
-
-      window.openDonationModal = window.openDonationModal || openPixModal;
-      window.closeDonationModal = window.closeDonationModal || closePixModal;
-
-      document.addEventListener('click', function (e) {
-        var openBtn = e.target.closest('.js-open-donation');
-        if (openBtn) {
-          e.preventDefault();
-          e.stopPropagation();
-          (window.openDonationModal || openPixModal)();
-          return;
-        }
-        if (e.target.closest('#donation-modal-close') || e.target.id === 'donation-modal-overlay') {
-          (window.closeDonationModal || closePixModal)();
-        }
-      }, true);
-    })();
-  </script>
   <script src="assets/javascript/main.js" defer></script>
-
 </body>
 </html>
