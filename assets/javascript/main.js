@@ -5,6 +5,75 @@
 
 'use strict';
 
+/* ── Donation Modal (PIX) — registrado cedo para os CTAs ── */
+(function initDonationModal() {
+  const modal = document.getElementById('donation-modal');
+  if (!modal) return;
+
+  const overlay   = document.getElementById('donation-modal-overlay');
+  const closeBtn  = document.getElementById('donation-modal-close');
+  const pixScreen = document.getElementById('donation-modal-pix-screen');
+  const copyBtn   = document.getElementById('modal-pix-copy-btn');
+  const pixInput  = document.getElementById('modal-pix-code');
+  const pixTitle  = document.getElementById('donation-modal-pix-title');
+  const iconCopy  = copyBtn?.querySelector('.donation-modal__copy-icon--copy');
+  const iconCheck = copyBtn?.querySelector('.donation-modal__copy-icon--check');
+
+  function openDonationModal() {
+    if (pixScreen) pixScreen.hidden = false;
+    modal.hidden = false;
+    modal.removeAttribute('hidden');
+    modal.style.display = 'flex';
+    modal.setAttribute('aria-labelledby', pixTitle?.id || 'donation-modal-pix-title');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDonationModal() {
+    modal.hidden = true;
+    modal.setAttribute('hidden', '');
+    modal.style.display = '';
+    document.body.style.overflow = '';
+  }
+
+  window.openDonationModal = openDonationModal;
+  window.closeDonationModal = closeDonationModal;
+
+  // Capture: garante abertura mesmo com outros listeners de âncora/scroll
+  document.addEventListener('click', (e) => {
+    const trigger = e.target.closest('.js-open-donation');
+    if (!trigger) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openDonationModal();
+  }, true);
+
+  if (copyBtn && pixInput) {
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(pixInput.value).then(() => {
+        if (iconCopy) iconCopy.hidden = true;
+        if (iconCheck) iconCheck.hidden = false;
+        copyBtn.setAttribute('aria-label', 'Código copiado');
+        setTimeout(() => {
+          if (iconCopy) iconCopy.hidden = false;
+          if (iconCheck) iconCheck.hidden = true;
+          copyBtn.setAttribute('aria-label', 'Copiar código PIX');
+        }, 2000);
+      }).catch(() => {});
+    });
+  }
+
+  closeBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    closeDonationModal();
+  });
+  overlay?.addEventListener('click', closeDonationModal);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !modal.hidden) closeDonationModal();
+  });
+})();
+
+
 /* ── Nav: escurece ao scrollar ───────────────── */
 (function initNav() {
   const nav = document.querySelector('.global-nav');
@@ -94,6 +163,9 @@
 (function initSmoothScroll() {
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', (e) => {
+      // CTAs de doação abrem o modal PIX — não rolam a página
+      if (anchor.classList.contains('js-open-donation')) return;
+
       const href = anchor.getAttribute('href');
       if (!href || href.length < 2 || !/^#[A-Za-z][\w-]*$/.test(href)) return;
       const target = document.querySelector(href);
@@ -187,85 +259,6 @@
         trigger.setAttribute('aria-expanded', 'false');
       }
     });
-  });
-})();
-
-
-/* ── Donation Modal (PIX → SEPAL) ────────────── */
-(function initDonationModal() {
-  const modal       = document.getElementById('donation-modal');
-  const overlay     = document.getElementById('donation-modal-overlay');
-  const closeBtn    = document.getElementById('donation-modal-close');
-  const pixScreen   = document.getElementById('donation-modal-pix-screen');
-  const sepalScreen = document.getElementById('donation-modal-sepal-screen');
-  const goSepalBtn  = document.getElementById('donation-modal-go-sepal');
-  const backPixBtn  = document.getElementById('donation-modal-back-pix');
-  const copyBtn     = document.getElementById('modal-pix-copy-btn');
-  const pixInput    = document.getElementById('modal-pix-code');
-  if (!modal || !pixScreen || !sepalScreen) return;
-
-  const pixTitle   = document.getElementById('donation-modal-pix-title');
-  const sepalTitle = document.getElementById('donation-modal-sepal-title');
-  const iconCopy   = copyBtn?.querySelector('.donation-modal__copy-icon--copy');
-  const iconCheck  = copyBtn?.querySelector('.donation-modal__copy-icon--check');
-
-  function showPixScreen() {
-    pixScreen.hidden = false;
-    sepalScreen.hidden = true;
-    modal.setAttribute('aria-labelledby', pixTitle?.id || 'donation-modal-pix-title');
-  }
-
-  function showSepalScreen() {
-    pixScreen.hidden = true;
-    sepalScreen.hidden = false;
-    modal.setAttribute('aria-labelledby', sepalTitle?.id || 'donation-modal-sepal-title');
-  }
-
-  function openDonationModal() {
-    showPixScreen();
-    modal.hidden = false;
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeDonationModal() {
-    modal.hidden = true;
-    document.body.style.overflow = '';
-    showPixScreen();
-  }
-
-  window.openDonationModal = openDonationModal;
-
-  document.querySelectorAll('.js-open-donation').forEach((link) => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      openDonationModal();
-    });
-  });
-
-  goSepalBtn?.addEventListener('click', showSepalScreen);
-  backPixBtn?.addEventListener('click', showPixScreen);
-
-  if (copyBtn && pixInput) {
-    copyBtn.addEventListener('click', () => {
-      const text = pixInput.value;
-      navigator.clipboard.writeText(text).then(() => {
-        if (iconCopy) iconCopy.hidden = true;
-        if (iconCheck) iconCheck.hidden = false;
-        copyBtn.setAttribute('aria-label', 'Código copiado');
-        setTimeout(() => {
-          if (iconCopy) iconCopy.hidden = false;
-          if (iconCheck) iconCheck.hidden = true;
-          copyBtn.setAttribute('aria-label', 'Copiar código PIX');
-        }, 2000);
-      }).catch(() => {});
-    });
-  }
-
-  closeBtn?.addEventListener('click', closeDonationModal);
-  overlay?.addEventListener('click', closeDonationModal);
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !modal.hidden) closeDonationModal();
   });
 })();
 
