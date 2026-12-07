@@ -1831,18 +1831,6 @@ button {
 }
 
 /* ══════════════════════════════════════════════
-   PARCEIRO — Logo SEPAL (já colorido em fundo escuro)
-══════════════════════════════════════════════ */
-.partner-item__logo--sepal {
-  filter: none;
-  opacity: 0.85;
-}
-
-.partner-item:hover .partner-item__logo--sepal {
-  opacity: 1;
-}
-
-/* ══════════════════════════════════════════════
    PARCEIRO — Logo IBP (fundo escuro = inverter)
 ══════════════════════════════════════════════ */
 .partner-item__logo--ibp {
@@ -1930,7 +1918,7 @@ button {
 
 
 /* ══════════════════════════════════════════════
-   DONATION MODAL — Doação via SEPAL
+   DONATION MODAL — Doação via PIX
 ══════════════════════════════════════════════ */
 
 @keyframes modalPanelIn {
@@ -1948,7 +1936,7 @@ button {
 .donation-modal {
   position: fixed;
   inset: 0;
-  z-index: 1100;
+  z-index: 10000;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1956,7 +1944,7 @@ button {
 }
 
 .donation-modal[hidden] {
-  display: none;
+  display: none !important;
 }
 
 /* Overlay com blur */
@@ -1984,22 +1972,13 @@ button {
   animation: modalPanelIn 0.28s cubic-bezier(0.34, 1.20, 0.64, 1) both;
 }
 
-.donation-modal__pix,
-.donation-modal__info {
+.donation-modal__pix {
   display: flex;
   flex-direction: column;
   gap: var(--space-xl);
   padding-top: var(--space-sm);
-}
-
-.donation-modal__pix {
   align-items: center;
   text-align: center;
-}
-
-.donation-modal__info {
-  text-align: left;
-  align-items: stretch;
 }
 
 .donation-modal__qr-wrapper {
@@ -2125,10 +2104,6 @@ button {
   fill: none;
 }
 
-.donation-modal__pix .donation-modal__actions {
-  width: 100%;
-}
-
 /* Botão fechar */
 .donation-modal__close {
   position: absolute;
@@ -2161,28 +2136,6 @@ button {
   fill: none;
 }
 
-/* Parceiro */
-.donation-modal__partner {
-  display: flex;
-  align-items: center;
-  gap: var(--space-sm);
-}
-
-.donation-modal__partner-label {
-  font-family: var(--font-body);
-  font-size: var(--text-sm);
-  font-weight: var(--font-medium);
-  color: var(--color-text-secondary);
-  text-transform: uppercase;
-  letter-spacing: var(--ls-wider);
-}
-
-.donation-modal__partner-logo {
-  height: 28px;
-  width: auto;
-  object-fit: contain;
-}
-
 /* Título */
 .donation-modal__title {
   font-family: var(--font-display);
@@ -2209,105 +2162,85 @@ button {
   font-weight: var(--font-semibold);
 }
 
-/* Ações */
-.donation-modal__actions {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-  margin-top: var(--space-sm);
-}
-
-/* Botão primário — ir para SEPAL */
-.donation-modal__btn-primary {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-xs);
-  font-family: var(--font-body);
-  font-size: var(--text-base);
-  font-weight: var(--font-bold);
-  text-decoration: none;
-  color: var(--color-bg-white);
-  background: var(--color-accent-secondary);
-  border-radius: var(--radius-md);
-  padding: 14px var(--space-lg);
-  transition: background 0.18s, transform 0.15s, box-shadow 0.18s;
-  box-shadow: 0 2px 12px rgba(19, 34, 56, 0.25);
-}
-
-.donation-modal__btn-primary svg {
-  width: 18px;
-  height: 18px;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  fill: none;
-  flex-shrink: 0;
-}
-
-.donation-modal__btn-primary:hover {
-  background: #0f1d30;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 20px rgba(19, 34, 56, 0.35);
-}
-
-/* Botão secundário — voltar ao PIX */
-.donation-modal__btn-secondary {
-  display: block;
-  width: 100%;
-  font-family: var(--font-body);
-  font-size: var(--text-md);
-  font-weight: var(--font-semibold);
-  text-align: center;
-  color: var(--color-text-secondary);
-  background: transparent;
-  border: none;
-  border-radius: var(--radius-md);
-  padding: 10px var(--space-lg);
-  cursor: pointer;
-  transition: color 0.18s, background 0.18s;
-}
-
-.donation-modal__btn-secondary:hover {
-  color: var(--color-text-dark);
-  background: var(--color-bg-alt);
-}
-
-/* Botão — alternativa SEPAL (na tela PIX) */
-.donation-modal__btn-pix {
-  display: block;
-  width: 100%;
-  font-family: var(--font-body);
-  font-size: var(--text-md);
-  font-weight: var(--font-semibold);
-  text-align: center;
-  color: var(--color-accent);
-  background: transparent;
-  border: 1.5px solid var(--color-accent);
-  border-radius: var(--radius-md);
-  padding: 12px var(--space-lg);
-  cursor: pointer;
-  transition: background 0.18s, color 0.18s, transform 0.15s;
-}
-
-.donation-modal__btn-pix:hover {
-  background: var(--color-accent);
-  color: var(--color-bg-white);
-  transform: translateY(-1px);
-}
-
 /* ── Responsivo ──────────────────────────────── */
 @media (max-width: 734px) {
-  .donation-modal__panel {
-    padding: var(--space-2xl) var(--space-lg) var(--space-xl);
+  .donation-modal {
+    --donation-modal-gutter: var(--space-lg);
+
+    align-items: center;
+    justify-content: center;
+    padding:
+      max(var(--donation-modal-gutter), env(safe-area-inset-top, 0px))
+      max(var(--donation-modal-gutter), env(safe-area-inset-right, 0px))
+      max(var(--donation-modal-gutter), env(safe-area-inset-bottom, 0px))
+      max(var(--donation-modal-gutter), env(safe-area-inset-left, 0px));
+    overflow: hidden;
   }
 
-  .donation-modal__info {
-    gap: var(--space-lg);
+  .donation-modal__panel {
+    flex-shrink: 1;
+    width: 100%;
+    max-width: calc(100vw - var(--donation-modal-gutter) * 2);
+    max-height: calc(100dvh - var(--donation-modal-gutter) * 2);
+    max-height: calc(100svh - var(--donation-modal-gutter) * 2);
+    margin: auto;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: var(--space-lg) var(--space-md) var(--space-md);
+    padding-top: calc(var(--space-lg) + var(--space-xs));
+    gap: var(--space-sm);
+    border-radius: var(--radius-xl);
+  }
+
+  .donation-modal__pix {
+    gap: var(--space-sm);
+    padding-top: 0;
   }
 
   .donation-modal__title {
-    font-size: var(--text-3xl);
+    font-size: var(--text-2xl);
+    padding-right: var(--space-xl);
+  }
+
+  .donation-modal__body {
+    font-size: var(--text-md);
+    line-height: var(--lh-normal);
+  }
+
+  .donation-modal__qr-wrapper {
+    width: min(200px, calc(100vw - var(--donation-modal-gutter) * 2 - var(--space-md) * 4));
+    height: auto;
+    max-height: none;
+  }
+
+  .donation-modal__qr {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+  }
+
+  .donation-modal__copy-row {
+    padding: 6px 6px 6px var(--space-xs);
+  }
+
+  .donation-modal__copy-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .donation-modal__notice {
+    font-size: 11px;
+    padding: 6px var(--space-xs);
+  }
+
+  .donation-modal__close {
+    top: var(--space-sm);
+    right: var(--space-sm);
+    width: 32px;
+    height: 32px;
+    background: var(--color-bg-alt);
   }
 }
